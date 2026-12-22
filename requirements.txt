@@ -7,3 +7,4 @@ pelican-more-categories
 pelican-photos
 pelican-sitemap
 python-slugify
+six
