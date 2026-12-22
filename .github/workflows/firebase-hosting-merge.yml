@@ -15,7 +15,10 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.x'
+          # Pin to Python 3.13 so Pillow (via pelican-photos) and other
+          # C-extension dependencies install from prebuilt binary wheels
+          # instead of compiling from source on newer 3.x releases.
+          python-version: '3.13'
 
       - name: Install Pelican and Dependencies
         run: |
