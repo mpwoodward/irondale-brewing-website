@@ -29,9 +29,9 @@ jobs:
       - name: Set up Node.js (npm)
         uses: actions/setup-node@v4
         with:
-          # Use Node 20 to satisfy firebase-tools and dependent packages that
-          # require Node >=20.0.0. Pin to major version 20 for stability.
-          node-version: '20'
+          # Use Node 24 LTS to satisfy firebase-tools (requires Node >=22 || >=24)
+          # and its dependencies. Pin to major version 24 for stability.
+          node-version: '24'
 
       - name: Generate Pelican Site (Build)
         run: pelican content -s publishconf.py
